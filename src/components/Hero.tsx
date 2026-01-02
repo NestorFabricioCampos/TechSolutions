@@ -14,7 +14,7 @@ export default function Hero() {
             <h1 className="text-5xl sm:text-6xl lg:text-7xl font-bold text-gray-900 leading-tight">
               Transformamos tu{' '}
               <span className="bg-gradient-to-r from-teal-600 to-cyan-600 bg-clip-text text-transparent">
-                negocio digital
+                negocio digital ARGENTINA
               </span>
             </h1>
 
